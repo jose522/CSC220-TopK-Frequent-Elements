@@ -1,0 +1,21 @@
+Input size: 50
+Basic solution time : 0.0097584 ms
+Improved solution time : 0.0177834 ms
+Input size: 100
+Basic solution time : 0.019775 ms
+Improved solution time : 0.0240918 ms
+Input size: 500
+Basic solution time : 0.227767 ms
+Improved solution time : 0.0842 ms
+Input size: 1000
+Basic solution time : 0.543334 ms
+Improved solution time : 0.111625 ms
+Input size: 2000
+Basic solution time : 1.69532 ms
+Improved solution time : 0.186933 ms
+Input size: 5000
+Basic solution time : 4.49613 ms
+Improved solution time : 0.131133 ms
+Input size: 10000
+Basic solution time : 16.731 ms
+Improved solution time : 0.2536 ms
