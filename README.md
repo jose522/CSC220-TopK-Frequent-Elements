@@ -1,50 +1,78 @@
-CSC 22000 — Top K Frequent Elements
+# CSC 22000 — Top K Frequent Elements
 
-Project Information
-Course: CSC 22000 — Algorithms
-LeetCode Problem: #347 — Top K Frequent Elements
-Difficulty: Medium
+## Project Information
 
-Team Members
+| | |
+|---|---|
+| **Course** | CSC 22000 — Algorithms |
+| **LeetCode Problem** | [#347 — Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) |
+| **Difficulty** | Medium |
 
-Apostolos Tsano — Programming & Presentation
+## Team Members
 
-Carlos Gramajo — Ideation
+| Name | Role |
+|---|---|
+| Apostolos Tsano | Programming & Presentation |
+| Carlos Gramajo | Ideation |
+| Joseph Lazo | Testing & Benchmarks |
 
-Joseph Lazo — Testing & Benchmarks
+## Project Description
 
-Project Description
+Our group is working on LeetCode Problem #347, **Top K Frequent Elements**.
 
-Our group is working on LeetCode Problem #347, Top K Frequent Elements.
+The goal is to find the `k` most frequently occurring distinct numbers in an array.
 
-The goal is to find the k most frequently occurring distinct numbers in an array.
+We compare two approaches:
 
-We plan to compare two approaches:
+### 1. Baseline Solution — Hashing + Sorting
 
-1. Baseline Solution
+1. Use a hash map to count the frequency of each number.
+2. Sort the distinct numbers by frequency.
+3. Return the top `k` numbers.
 
-Use a hash map to count the frequency of each number.
+| | Complexity |
+|---|---|
+| **Best-case time** | `O(n)`, when every element is the same number |
+| **Worst-case time** | `O(n log n)`, when every element is a different number |
+| **Space** | `O(n)` |
 
-Sort the distinct numbers by frequency.
+### 2. Improved Solution — Hashing + Bucket Sort
 
-Return the top k numbers.
+1. Use a hash map to count frequencies.
+2. Use bucket sort to find the top `k` frequent numbers.
 
-Expected time complexity: O(n log n).
+| | Complexity |
+|---|---|
+| **Best-case time** | `O(n)` |
+| **Worst-case time** | `O(n)` |
+| **Space** | `O(n)` |
 
-Expected space complexity: O(n).
+## Files
 
-2. Improved Solution
+| File | Description |
+|---|---|
+| `baseline.cpp` | Baseline solution (hash map + sort) |
+| `improved.cpp` | Improved solution (hash map + bucket sort) |
+| `tests.cpp` | Correctness tests for both solutions |
+| `benchmark.cpp` | Timing comparison of both solutions |
+| `benchmark_results.txt` | Saved benchmark output |
 
-Use a hash map to count frequencies.
+## How to Run
 
-Use bucket sort to find the top k frequent numbers.
+```bash
+# Run the tests
+g++ tests.cpp -o tests
+./tests
 
-Expected time complexity: O(n).
+# Run the benchmark
+g++ -O2 benchmark.cpp -o benchmark
+./benchmark
+```
 
-Expected space complexity: O(n).
+## Proposed Project Twist
 
-Proposed Project Twist
-
-Our group is considering extending the problem to find the top k frequent elements across multiple arrays.
+Our group is considering extending the problem to find the top `k` frequent elements across **multiple arrays**.
 
 The exact requirements and implementation of this variation are still being discussed.
+
+- We used AI to format the readme, so as to not waste time writing markdown code.
