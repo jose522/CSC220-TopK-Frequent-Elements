@@ -4,43 +4,22 @@ using namespace std;
 
 class ImprovedSolution {
 public:
-    vector<int> topKFrequent(vector<int>& nums, int k) 
-	{
-        //here the hash map will store each number and its frequency
-		unordered_map<int, int> frequency;
+    vector<int> topKFrequent(vector<int>& nums, int k) {
+		unordered_map<int, int> freq; // A hash map that stores frequencies
+		for (int x : nums) freq[x]++; // Adds or increases the counter for each key.
 
-        // Count how many times each number appears
-        for (int i = 0; i < nums.size(); i++) 
-		{
-            frequency[nums[i]]++;
-        }
-		
-		//the vector will create buckets to group numbers based on their certain frequency
-        vector<vector<int>> buckets(nums.size() + 1);
+		int n = nums.size();
+		vector<vector<int>> buckets(n + 1); // Create the "buckets".
+		for (auto& p : freq) buckets[p.second].push_back(p.first); // Puts each number into its corresponding bucket.
 
-        // Group numbers based on their frequency
-        for (auto it = frequency.begin(); it != frequency.end(); it++) 
-		{
-            int number = it->first;
-            int count = it->second;
-            buckets[count].push_back(number);
-        }
-
-		//this vector will store the final k most frequent numbers
-        vector<int> result;
-
-        // this will start with the highest frequency and go backwords from there
-        for (int i = nums.size(); i >= 1; i--) 
-		{
-            for (int j = 0; j < buckets[i].size(); j++) 
-			{
-                result.push_back(buckets[i][j]);
-                if (result.size() == k) 
-				{
-                    return result;
-                }
-            }
-        }
-        return result;
-    }
+		// Goes through the buckets and returns the top k.
+		vector<int> result;
+		for (int i = n; i >= 1; i--){
+			for (int x : buckets[i]){
+				result.push_back(x);
+				if((int)result.size() == k) return result;
+			}
+		}
+		return result;
+	}
 };
