@@ -75,4 +75,6 @@ Our group is considering extending the problem to find the top `k` frequent elem
 
 The exact requirements and implementation of this variation are still being discussed.
 
+##
+
 - We used AI to format the readme, so as to not waste time writing markdown code.
