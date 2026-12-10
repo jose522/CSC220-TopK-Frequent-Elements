@@ -71,10 +71,11 @@ g++ -O2 benchmark.cpp -o benchmark
 
 ## Proposed Project Twist
 
-Our group is considering extending the problem to find the top `k` frequent elements across **multiple arrays**.
+Our group is considering extending the problem to find the top `k` frequent elements across **multiple arrays**. 
 
 The exact requirements and implementation of this variation are still being discussed.
 
 ##
 
 - We used AI to format the readme, so as to not waste time writing markdown code.
+- AI was also used to double check if benchmarking was done correctly and to double check terminal and Git commands when working with the different files. 
