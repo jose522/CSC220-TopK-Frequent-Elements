@@ -1,21 +1,30 @@
 Input size: 50
-Basic solution time : 0.0097584 ms
-Improved solution time : 0.0177834 ms
+Basic solution time : 0.0079916 ms
+Improved solution time : 0.0096 ms
 Input size: 100
-Basic solution time : 0.019775 ms
-Improved solution time : 0.0240918 ms
+Basic solution time : 0.01305 ms
+Improved solution time : 0.0134168 ms
 Input size: 500
-Basic solution time : 0.227767 ms
-Improved solution time : 0.0842 ms
+Basic solution time : 0.0479918 ms
+Improved solution time : 0.0690834 ms
 Input size: 1000
-Basic solution time : 0.543334 ms
-Improved solution time : 0.111625 ms
+Basic solution time : 0.120059 ms
+Improved solution time : 0.122708 ms
 Input size: 2000
-Basic solution time : 1.69532 ms
-Improved solution time : 0.186933 ms
+Basic solution time : 0.159492 ms
+Improved solution time : 0.163617 ms
 Input size: 5000
-Basic solution time : 4.49613 ms
-Improved solution time : 0.131133 ms
+Basic solution time : 0.366675 ms
+Improved solution time : 0.362017 ms
 Input size: 10000
-Basic solution time : 16.731 ms
-Improved solution time : 0.2536 ms
+Basic solution time : 0.741742 ms
+Improved solution time : 0.688316 ms
+Input size: 50000
+Basic solution time : 2.66098 ms
+Improved solution time : 2.49172 ms
+Input size: 100000
+Basic solution time : 3.51822 ms
+Improved solution time : 3.37932 ms
+Input size: 200000
+Basic solution time : 5.0783 ms
+Improved solution time : 5.06052 ms

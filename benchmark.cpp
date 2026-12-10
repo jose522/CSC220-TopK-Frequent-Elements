@@ -11,7 +11,7 @@ int main()
 	ImprovedSolution improved;
 	
 	//this will be for large input sizes
-	vector<int> sizes={50,100,500,1000,2000,5000,10000};
+	vector<int> sizes={50,100,500,1000,2000,5000,10000,50000,100000,200000};
 	for(int i=0; i<sizes.size();i++)
 	{
 		vector<int> nums;
